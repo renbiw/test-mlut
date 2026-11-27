@@ -1,0 +1,11 @@
+@use 'mlut' with (
+  $colors: (
+    'pink': #e8458b,
+    'light-pink': #fadbea,
+    'purple': #e6e6fd,
+    'gray': #4a4a4a,
+  ),
+  $jit: (
+    'content': ['index.html']
+  ),
+);
